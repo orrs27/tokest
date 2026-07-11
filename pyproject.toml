@@ -1,0 +1,8 @@
+[project]
+name = "tokest"
+version = "0.1.0"
+description = "Token count estimates with pluggable heuristics"
+authors = [{ name = "Owen Reed" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
